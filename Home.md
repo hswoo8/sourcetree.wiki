@@ -1,1 +1,1 @@
-<div><object width="560" height="315"><param name="movie" value="https://www.youtube.com/v/gXhSHWuMQE4?version=3"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="https://www.youtube.com/v/gXhSHWuMQE4?version=3" type="application/x-shockwave-flash" width="560" height="315" allowscriptaccess="always" allowfullscreen="true"></embed></object></div>
+<iframe width="560" height="315" src="http://www.youtube.com/embed/JOynRkYWFSM" frameborder="0" allowfullscreen></iframe>
